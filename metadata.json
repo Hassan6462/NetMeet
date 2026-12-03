@@ -1,0 +1,6 @@
+{
+  "name": "NetMeet",
+  "description": "Internet-Based Voice and Video Communication System demonstrating TCP/UDP socket programming, WebRTC real-time media, and physical network architecture.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": []
+}
